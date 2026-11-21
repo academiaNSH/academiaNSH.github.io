@@ -260,36 +260,6 @@
         </ul>
       </section>
 
-
-
-
-</body>
-</html>
-
-  var accepted = null;
-  try { accepted = localStorage.getItem("cookie-ok"); } catch (error) { accepted = null; }
-  if (!accepted) note.classList.add("is-visible");
-  var button = note.querySelector("[data-cookie-accept]");
-  if (button) {
-    button.addEventListener("click", function () {
-      note.classList.remove("is-visible");
-      try { localStorage.setItem("cookie-ok", "1"); } catch (error) {}
-    });
-  }
-})();
-
-    </nav>
-  </div>
-</footer>
-
-<div class="cookie-note" data-cookie-note>
-  <p>Сайт использует cookie, чтобы считать посещения.</p>
-  <button type="button" data-cookie-accept>Понятно</button>
-</div>
-<script>
-(function () {
-  var note = document.querySelector("[data-cookie-note]");
-
     </div>
 
   </div>
@@ -301,3 +271,30 @@
       <a href="../">Главная</a>
       <a href="../izlozhenie/">Изложение</a>
       <a href="https://academiansh.github.io/academy-ai-digest/" target="_blank" rel="noopener">AI-дайджест</a>
+      <a href="https://vk.ru/academia_nsh" target="_blank" rel="noopener">ВКонтакте</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="cookie-note" data-cookie-note>
+  <p>Сайт использует cookie, чтобы считать посещения.</p>
+  <button type="button" data-cookie-accept>Понятно</button>
+</div>
+<script>
+(function () {
+  var note = document.querySelector("[data-cookie-note]");
+  if (!note) return;
+  var accepted = null;
+  try { accepted = localStorage.getItem("cookie-ok"); } catch (error) { accepted = null; }
+  if (!accepted) note.classList.add("is-visible");
+  var button = note.querySelector("[data-cookie-accept]");
+  if (button) {
+    button.addEventListener("click", function () {
+      note.classList.remove("is-visible");
+      try { localStorage.setItem("cookie-ok", "1"); } catch (error) {}
+    });
+  }
+})();
+</script>
+</body>
+</html>
