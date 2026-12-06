@@ -29,6 +29,40 @@
   .home-hero .lead{margin-inline:auto;max-width:56ch}
   .home-cards{margin-bottom:clamp(28px,5vw,48px)}
 
+  .issue-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:14px;
+  }
+
+  .issue-link{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:36px;
+    padding:6px 14px;
+    border:1.5px solid var(--line-soft);
+    border-radius:999px;
+    background:#fff;
+    color:#24507a;
+    font-size:.88rem;
+    font-weight:700;
+    text-decoration:none;
+    transition:border-color .18s ease, background .18s ease;
+  }
+
+  .issue-link:hover,
+  .issue-link:focus-visible{
+    border-color:rgba(28,63,96,.45);
+    background:#f4fbff;
+  }
+
+  .issue-link--main{
+    border-color:#b9e0f7;
+    background:#e9f6ff;
+  }
+
   .people{
     display:grid;
     grid-template-columns:repeat(3,minmax(0,1fr));
@@ -147,9 +181,13 @@
             <path d="M36 6c.4 2 1.2 2.8 3.2 3.2-2 .4-2.8 1.2-3.2 3.2-.4-2-1.2-2.8-3.2-3.2 2-.4 2.8-1.2 3.2-3.2Z" stroke="#f0b429" stroke-width="1.6"/>
           </svg>
         </div>
-        <h3>AI-дайджест для новичков</h3>
-        <p>Десять коротких материалов про искусственный интеллект: что это, как пользоваться и где подвох. Читается за пять минут.</p>
-        <a class="card-link" href="https://academiansh.github.io/academy-ai-digest/" target="_blank" rel="noopener">Открыть дайджест</a>
+        <h3>AI-дайджест для новичков</h3>
+        <p>Десять коротких материалов про искусственный интеллект: что это, как пользоваться и где подвох. Читается за пять минут.</p>
+        <div class="issue-links" aria-label="Выпуски AI-дайджеста">
+          <a class="issue-link issue-link--main" href="https://academiansh.github.io/academy-ai-digest/">Выпуск 1</a>
+          <a class="issue-link" href="https://academiansh.github.io/academy-ai-digest/vypusk-2.html">Выпуск 2</a>
+          <a class="issue-link" href="https://academiansh.github.io/academy-ai-digest/vypusk-3.html">Выпуск 3</a>
+        </div>
       </li>
     </ul>
 
