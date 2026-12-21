@@ -98,6 +98,15 @@
   min-width: 0;
 }
 
+.webinar-column--winter {
+  margin-top: clamp(18px, 3vw, 28px);
+}
+
+.webinar-list--winter {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
 .group-head {
   display: flex;
   flex-wrap: wrap;
@@ -274,6 +283,10 @@
 
 @media (max-width: 820px) {
   .webinar-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .webinar-list--winter {
     grid-template-columns: 1fr;
   }
 
